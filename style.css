@@ -1,0 +1,141 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+    background: #0b0b0b;
+    color: #fff;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 80px;
+}
+
+.logo {
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #ff004f;
+}
+
+nav a {
+    color: #fff;
+    margin-left: 25px;
+    text-decoration: none;
+}
+
+nav a:hover {
+    color: #ff004f;
+}
+
+/* HERO */
+.hero {
+    padding: 120px 80px;
+}
+
+.hero .role {
+    color: #aaa;
+    margin-bottom: 10px;
+}
+
+.hero h1 {
+    font-size: 50px;
+}
+
+.hero span {
+    color: #ff004f;
+}
+
+/* SECTIONS */
+section {
+    padding: 80px;
+}
+
+h2 {
+    font-size: 36px;
+    margin-bottom: 30px;
+}
+
+/* ABOUT */
+.about-text {
+    max-width: 700px;
+    color: #ccc;
+    margin-bottom: 30px;
+}
+
+.tabs span {
+    margin-right: 30px;
+    cursor: pointer;
+    color: #aaa;
+}
+
+.tabs .active {
+    color: #ff004f;
+    border-bottom: 2px solid #ff004f;
+}
+
+.tab-content ul li {
+    margin: 12px 0;
+    color: #ccc;
+}
+
+/* SERVICES */
+.services {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+}
+
+.service-box {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+.service-box h3 {
+    margin-bottom: 10px;
+    color: #ff004f;
+}
+
+/* WORK */
+.work {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 30px;
+}
+
+.work-card {
+    background: #1a1a1a;
+    padding: 30px;
+    border-radius: 10px;
+}
+
+/* CONTACT */
+.contact-box {
+    background: #1a1a1a;
+    padding: 30px;
+    max-width: 500px;
+    border-radius: 10px;
+}
+
+.contact-box p {
+    margin-bottom: 10px;
+    color: #ccc;
+}
+
+/* FOOTER */
+footer {
+    text-align: center;
+    padding: 20px;
+    background: #000;
+    color:#ccc;
+}
